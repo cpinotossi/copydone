@@ -1,0 +1,17 @@
+*.js.map
+*.ts
+.git*
+.vscode
+local.settings.json
+test
+.env
+README.md
+.DS_Store
+.nyc_output
+coverage
+*.log
+*.xml
+.azure/
+docs/
+examples/
+.github/

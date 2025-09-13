@@ -1,0 +1,11 @@
+{
+  "name": "dns-apex-sync-function",
+  "version": "1.0.0",
+  "description": "Event Grid triggered apex A record replication using Azure SDK (no CLI)",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@azure/identity": "^4.1.0",
+    "@azure/arm-privatedns": "^3.3.1"
+  }
+}
